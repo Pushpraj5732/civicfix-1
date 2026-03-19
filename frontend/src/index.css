@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@tailwind utilities;
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+.primary-btn{
+    @apply rounded-full cursor-pointer;
+}
+
+*{
+    font-family: "Source Sans Pro", sans-serif;
+}
+
+section{
+    @apply py-20;
+}
